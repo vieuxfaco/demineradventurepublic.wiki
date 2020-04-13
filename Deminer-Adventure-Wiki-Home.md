@@ -2,7 +2,7 @@ Here are some stuff about the Deminer Adventure Game.
 
 # Goal of the game
 
-The player goal is the discover the position of every single mine on a field.
+The player goal is to discover the position of every single mine on a field.
 The player wins the game when all tiles without a mine are discovered.
 The player loss the game by walking or hitting a mine.
 
