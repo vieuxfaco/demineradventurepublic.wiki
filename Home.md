@@ -1,4 +1,4 @@
-# DEMINEUR ADVENTURE WIKI HOME
+# DEMINER ADVENTURE WIKI HOME
 
 Here are some stuff about the Deminer Adventure Game.
 
