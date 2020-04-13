@@ -34,7 +34,7 @@ This game mode currently allow players to jump. Tile aren't discovered under pla
 This game mode is currently avalaible with 3 difficulty levels (was Windows Deminer defaults) : 
 * Easy : 9 by 9 field, with 10 mines
 * Normal : 16 by 16 field, with 40 mines
-* Expert : 16 by 30 field, with 99 mines
+* Expert : 30 by 16 field, with 99 mines
 
 # Aiming
 During play, mouse cursor is disabled. Clics are made from the middle of the screen, at the viewfinder place. 
