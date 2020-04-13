@@ -1,14 +1,12 @@
-# Deminer Adventure Wiki Home
+Here are some stuff about the Deminer Adventure Game.
 
-Here are stuffs about the Deminer Adventure Game.
-
-## Goal
+# Goal of the game
 
 The player goal is the discover the position of every single mine on a field.
 The player wins the game when all tiles without a mine are discovered.
 The player loss the game by walking or hitting a mine.
 
-## Mecanisms
+# Mecanisms
 
 Minefield tiles are discovered when : 
 * the player walk on it (just moving around)  
@@ -21,12 +19,11 @@ At any time during play or after a game is won or loss, the player can hit Escap
 
 A timer starts when the first tile is discovered and stop when the player ends the game, regardless it is a victory or a defeat.
 
-
-## Game Modes
+# Game Modes
 
 Current game only embeds "Bordered field" game mode. More will come.
 
-### Bordered field
+## Bordered field
 
 The player is able to move around the minefield. Falling outside the borders will replace the player at the starting position, but, if started, will not restart game timer. Yes this is teleportation.
 
@@ -37,11 +34,11 @@ This game mode is currently avalaible with 3 difficulty levels (was Windows Demi
 * Normal : 16 by 16 field, with 40 mines
 * Expert : 16 by 30 field, with 99 mines
 
-## Aiming
+# Aiming
 During play, mouse cursor is disabled. Clics are made from the middle of the screen, at the viewfinder place. 
 
-## Controls
-### Keyboard Controls
+# Controls
+## Keyboard Controls
 
 Key(s)|Effect
 ------|-------
@@ -71,7 +68,10 @@ Any directionnal arrow or analog stick|Moves player
 
 Not yet implemented neither tested. Pending.
 
-Bug report & feature request
-----------------------------
+#Where can I find the game ?
+
+Currently not available to the public. It should be released at some stage on Steam for Windows & Mac plateform in early access.
+
+#Bug report & feature request
 
 Feel free to use [Issue tracker](https://github.com/vieuxfaco/demineradventurepublic/issues) for any bug reports, feature requests or suggestions.
