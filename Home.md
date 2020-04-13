@@ -1,4 +1,4 @@
-****DEMINEUR ADVENTURE
+# DEMINEUR ADVENTURE WIKI HOME
 
 Here are some stuff about the Deminer Adventure Game.
 
@@ -70,10 +70,10 @@ Any directionnal arrow or analog stick|Moves player
 
 Not yet implemented neither tested. Pending.
 
-#Where can I find the game ?
+# Where can I find the game ?
 
 Currently not available to the public. It should be released at some stage on Steam for Windows & Mac plateform in early access.
 
-#Bug report & feature request
+# Bug report & feature request
 
 Feel free to use [Issue tracker](https://github.com/vieuxfaco/demineradventurepublic/issues) for any bug reports, feature requests or suggestions.
