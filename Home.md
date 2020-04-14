@@ -49,6 +49,7 @@ ARROWS|Moves player
 ESC|During play, abort game and leave to main menu
 SPACE|Jump
 F3|Toggles debug displayed (bottom right corner of the screen) for current game
+TAB|Cancels autorestart if any is running
 
 ## Mouse controls
 
