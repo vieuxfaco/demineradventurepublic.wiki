@@ -1,3 +1,5 @@
+![Deminer Adventure](![logo1](https://user-images.githubusercontent.com/46256203/79280337-6ad66200-7eb0-11ea-8fd5-385dc95d62a0.png))
+
 # DEMINER ADVENTURE WIKI HOME
 
 Here are some stuff about the Deminer Adventure Game.
